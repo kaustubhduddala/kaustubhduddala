@@ -1,3 +1,5 @@
+REMEMBER: Open source software is incredibly important. Be kind, because it’s one of the few things left on the internet not trying to charge you a monthly subscription for generated slop.
+
 <picture decoding="async" loading="lazy">
   <source media="(prefers-color-scheme: light)" srcset="https://pixel-profile-ui.vercel.app/api/github-stats?username=kaustubhduddala&screen_effect=true&include_all_commits=true&pixelate_avatar=false&background=linear-gradient%280deg%2C+%23591DB4FF+72%25%2C+%23591DB4FF+58%25%29+%2C+url%28https%3A%2F%2Fi.postimg.cc%2FCKQt9nys%2FScreenshot-2025-01-23-at-1-55-39-PM.png%29&color=%23ffffffFF&hide=stars">
   <source media="(prefers-color-scheme: dark)" srcset="https://pixel-profile-ui.vercel.app/api/github-stats?username=kaustubhduddala&screen_effect=true&include_all_commits=true&pixelate_avatar=false&background=linear-gradient%280deg%2C+%23591DB4FF+72%25%2C+%23591DB4FF+58%25%29+%2C+url%28https%3A%2F%2Fi.postimg.cc%2FCKQt9nys%2FScreenshot-2025-01-23-at-1-55-39-PM.png%29&color=%23ffffffFF&hide=stars">
